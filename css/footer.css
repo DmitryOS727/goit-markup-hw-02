@@ -2,8 +2,12 @@
     background-color: #2e2f42;
 }
 
-.footer-logo-accent {
+.footer-logo {
     color: #f4f4fd;
+}
+
+.footer-logo-accent {
+    color: #4d5ae5;
 }
 
 .footer-text {

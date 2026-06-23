@@ -5,12 +5,23 @@
 .hero-title {
     font-size: 56px;
     line-height: 1.07;
+    letter-spacing: 0.02em;
     color: #ffffff;
     text-align: center;
 }
 
 .hero-button {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
     background-color: #4d5ae5;
     color: #ffffff;
     cursor: pointer;
+}
+
+.hero-button:hover,
+.hero-button:focus {
+    background-color: #404bbf;
 }
